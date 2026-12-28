@@ -39,7 +39,7 @@ Admin access is protected by a username and PIN, with a maximum of three login a
 | **Discount Management** | Set a discount percentage for a product. |
 | **Search and Sort** | Search products using linear search or binary search. |
 | **Order Management** | Add orders, view all orders, search by customer name, update order status, and cancel pending orders. |
-| **Product Menu** | Display all products and their prices. |
+| **Product Menu** | Display all products and their prices |
 
 ---
 
