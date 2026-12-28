@@ -152,7 +152,7 @@ orderID|customerName|itemName|quantity|itemPrice|totalBill|status
 
 ### Temporary File
 
-The program also uses `temp.txt` temporarily when updating or cancelling an order. Both files are used in the program's working directory.
+The program also uses `temp.txt` temporarily when updating or cancelling an order Both files are used in the program's working directory.
 
 ---
 
