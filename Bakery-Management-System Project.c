@@ -56,7 +56,7 @@ void purchaseItems(const char *itemNames[], float productData[][2], int currentS
 void cancelCustomerOrder(void);
 
 /* =========================================================
-   FUNCTION PROTOTYPES
+   FUNCTION PROTOTYPESS
    ========================================================= */
 
 /* Login and main menus */
