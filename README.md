@@ -128,7 +128,7 @@ bakery.exe
 
 ## Data Storage
 
-The program uses text files to manage order records.
+The program uses text files to store and handle order information.
 
 ### Orders File
 
