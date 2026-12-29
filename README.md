@@ -80,7 +80,7 @@ The project is developed using the C programming language and incorporates the f
 
 - A C compiler supporting **C99 or later**
 - GCC or MinGW
-- Dev-C++ or another C IDE (optional)
+- Dev-C++ or another C IDE (optional).
 
 The program uses standard C libraries:
 
@@ -122,8 +122,7 @@ bakery.exe
 3. Paste the C program into the editor.
 4. Save the file as `bakery.c`.
 5. Select **Execute → Compile & Run** (or press `F11`, depending on the Dev-C++ version).
-6. Use the on-screen menu to select Customer Console, Admin Console, or Exit.
-
+6. Choose Customer Console, Admin Console, or Exit from the displayed menu.
 ---
 
 ## Data Storage
